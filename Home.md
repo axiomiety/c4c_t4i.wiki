@@ -64,4 +64,4 @@ And to write the schema to file use `> fs.writeFileSync('utils/dbschema/question
         questionList: [ 3 ],
         questions: { '3': [Object] } } ]
 
-
+*WARNING*: the schema above doesn't deal with `questions` properly - it should be of the `additionalProperties` type, and `questionList` should ideally be a list of strings (keys in JSON can only be strings technically). I had to edit it manually.

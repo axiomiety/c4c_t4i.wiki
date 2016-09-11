@@ -46,3 +46,5 @@ Note however that the `generate-schema` module should be able to handle `mongoos
       grade: 'Date',
       questions: 'Date',
       questionList: 'Date' }
+
+And to write the schema to file use `> fs.writeFileSync('utils/dbschema/question_set.json',JSON.stringify(s))`.
